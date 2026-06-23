@@ -30,7 +30,7 @@ sprint03-analise-instacart/
 
 ## ▶️ Como visualizar
 
-👉 [Abrir no Google Colab](https://colab.research.google.com/github/LucasSvieira97/sprint03-analise-instacart/blob/main/notebook.ipynb)
+👉 [Abrir no Google Colab](https://colab.research.google.com/github/LucasSvieira97/sprint03-analise-instacart/blob/main/notebook_03.ipynb)
 
 ## 📌 Resultado
 
